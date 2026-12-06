@@ -36,3 +36,21 @@
   .member-page .member-gallery img { max-width: none; width: min(85%,220px); flex: none; scroll-snap-align: start; }
   .member-page .toc { display: none; }
 }
+
+/* Four clear destinations with an expandable overflow panel. */
+.mobile-navigation{display:none}
+@media(max-width:1100px){
+ .sidebar{position:static;width:auto;height:0;padding:0;border:0;overflow:visible}.sidebar .wordmark,.sidebar-bottom,#navigation{display:none}.workspace{margin-left:0;padding-bottom:calc(80px + env(safe-area-inset-bottom))}
+ .mobile-navigation{display:block;position:fixed;inset:auto 0 0;z-index:40}
+ .mobile-bottom-bar{position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;background:var(--sidebar);border-top:1px solid var(--line);padding:8px max(8px,env(safe-area-inset-right)) calc(8px + env(safe-area-inset-bottom)) max(8px,env(safe-area-inset-left))}
+ .mobile-bottom-bar>a,.mobile-bottom-bar>button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-width:0;min-height:56px;padding:6px 2px;border:0;border-radius:10px;background:transparent;color:var(--ink);font-size:13px;font-weight:500;line-height:1.25;text-align:center}
+ .mobile-bottom-bar>a[aria-current=page],.mobile-bottom-bar>button.is-current,.mobile-bottom-bar>button[aria-expanded=true]{background:var(--navy);color:#fff}
+ .mobile-navigation svg{display:block;flex:none;width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+ .mobile-more-panel{position:absolute;right:12px;bottom:calc(88px + env(safe-area-inset-bottom));z-index:1;width:min(420px,calc(100vw - 24px));padding:10px;background:var(--canvas);border:1px solid var(--line);border-radius:14px;box-shadow:0 8px 30px #352c2920}
+ .mobile-more-panel nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.mobile-more-panel nav a{min-height:58px;display:flex;align-items:center;gap:12px;padding:12px;border-radius:8px;color:var(--ink);font-size:15px}.mobile-more-panel nav a:hover,.mobile-more-panel nav a[aria-current=page]{background:var(--sidebar);color:var(--navy)}
+ .mobile-more-backdrop{position:fixed;inset:0;z-index:0;border:0;border-radius:0;padding:0;background:#20181133;cursor:default}
+ .mobile-more-panel[hidden],.mobile-more-backdrop[hidden]{display:none}
+ #back-to-top{bottom:calc(94px + env(safe-area-inset-bottom))}
+}
+.mobile-more-backdrop:hover{background:#20181133}
+@media(max-width:1100px){.mobile-more-panel nav{grid-template-columns:minmax(0,1fr)}.mobile-more-panel{max-height:calc(100dvh - 112px);overflow-y:auto}}
