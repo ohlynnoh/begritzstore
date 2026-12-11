@@ -6,3 +6,6 @@
 
 /* Optional highlights preserve the original conversation underneath. */
 .space-highlights .qa-session{margin-bottom:12px}.space-full{border-top:1px solid var(--line);margin-top:20px}.space-full>summary{cursor:pointer;padding:20px 4px;color:var(--navy);font-size:15px;font-weight:600;list-style-position:inside}.space-full>summary:focus-visible{outline:2px solid var(--navy);outline-offset:3px}.space-full-content{padding-top:8px}.space-highlights .qa-flat:first-child{padding-top:8px}
+
+/* Official bilingual SPACE titles alongside each date. */
+.space-date>summary{align-items:flex-start}.space-date>summary>time{white-space:nowrap;flex:none;line-height:1.65}.space-date>summary>.space-session-titles{display:flex;flex:1;min-width:0;flex-direction:column;gap:16px;color:inherit}.space-session-title{display:flex;flex-direction:column;gap:5px;line-height:1.65;overflow-wrap:anywhere}.space-session-title [lang="zh-Hant"]{font-size:16px;font-weight:600}.space-session-title [lang="ko"]{font-size:14px;font-weight:400;color:var(--muted);white-space:pre-line}.space-date>summary .topic-chevron{flex-shrink:0;margin-top:10px}@media(max-width:600px){.space-date>summary{flex-wrap:wrap;gap:10px 14px}.space-date>summary>.space-session-titles{order:3;flex-basis:100%}.space-date>summary .topic-chevron{margin-left:auto}.space-session-title [lang="zh-Hant"]{font-size:15px}}
