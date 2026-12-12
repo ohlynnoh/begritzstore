@@ -1269,8 +1269,8 @@ window.BEGRITZ_DATA = {
       "mediaKind": "other",
       "category": "group",
       "eventTime": "",
-      "id": "radio-20261204",
-      "title": "🎙️ BEGRITZ《深夜電台》｜2026/12/04",
+      "id": "radio-ep03",
+      "title": "🎙️ BEGRITZ《深夜電台》EP.03",
       "date": "2026-12-04",
       "members": [
         "chan",
@@ -1281,7 +1281,7 @@ window.BEGRITZ_DATA = {
       "updated": "2026-12-11T13:35:28.617Z",
       "summary": "CHAN、SINI 聊禮物、回憶與彼此的心意",
       "qaLayout": "accordion",
-      "qaSourceLabel": "12/4 BEGRITZ 深夜電台（Berriz）"
+      "qaSourceLabel": "BEGRITZ《深夜電台》EP.03"
     },
     {
       "id": "event-20261209-sini-birthday",
@@ -1328,11 +1328,11 @@ window.BEGRITZ_DATA = {
       "updated": "2026-12-11T14:10:07.604Z"
     },
     {
-      "id": "radio-ep03",
+      "id": "radio-ep04",
       "type": "note",
       "column": "radio",
       "status": "published",
-      "title": "🎙️ BEGRITZ《深夜電台》EP.03",
+      "title": "🎙️ BEGRITZ《深夜電台》EP.04",
       "date": "2026-12-11",
       "members": [
         "doha",
